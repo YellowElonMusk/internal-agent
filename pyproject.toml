@@ -1,0 +1,17 @@
+[project]
+name = "internal-agent"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "slack-bolt>=1.21",
+    "anthropic>=0.40",
+    "python-dotenv>=1.0",
+    "apscheduler>=3.10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+agent = "main:main"
